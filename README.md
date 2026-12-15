@@ -1,6 +1,12 @@
 # Selenium Pytest Allure Framework
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.15-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.15-blue?logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium\&logoColor=white)" alt="Selenium">   \<img src="[https://img.shields.io/badge/Pytest-Testing-0A9EDC?logo=pytest&logoColor=white](https://img.shields.io/badge/Pytest-Testing-0A9EDC?logo=pytest\&logoColor=white)" alt="Pytest">   \<img src="[https://img.shields.io/badge/Allure-Reporting-FF6A00?logo=allure&logoColor=white](https://img.shields.io/badge/Allure-Reporting-FF6A00?logo=allure\&logoColor=white)" alt="Allure">   \<img src="[https://img.shields.io/badge/BDD-Pytest--BDD-6C3483](https://img.shields.io/badge/BDD-Pytest--BDD-6C3483)" alt="BDD"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium">
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest">
+  <img src="https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge" alt="Allure">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
 **Фреймворк автоматизированного UI-тестирования**, разработанный на Python с использованием Selenium WebDriver и Pytest. Проект демонстрирует построение переиспользуемой инфраструктуры автотестирования, работу с BDD, параметризацией, конфигурацией окружений и формированием Allure-отчётов.
 
@@ -72,37 +78,24 @@ allure serve allure-results
 
 ## 🛠️ Технологический стек
 
-\<p align="center">
-&#x20; \<a href="[https://www.python.org/](https://www.python.org/)">
-&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="65" alt="Python">
-&#x20; \</a>
-&#x20; \&nbsp;\&nbsp;
-&#x20; \<a href="[https://www.selenium.dev/](https://www.selenium.dev/)">
-&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg)" width="65" alt="Selenium">
-&#x20; \</a>
-&#x20; \&nbsp;\&nbsp;
-&#x20; \<a href="[https://docs.pytest.org/](https://docs.pytest.org/)">
-&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg)" width="65" alt="Pytest">
-&#x20; \</a>
-&#x20; \&nbsp;\&nbsp;
-&#x20; \<a href="[https://allurereport.org/](https://allurereport.org/)">
-&#x20;   \<img src="[https://avatars.githubusercontent.com/u/5879127?s=200&v=4](https://avatars.githubusercontent.com/u/5879127?s=200\&v=4)" width="65" alt="Allure">
-&#x20; \</a>
-&#x20; \&nbsp;\&nbsp;
-&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)">
-&#x20;   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="65" alt="Git">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium">
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest">
+  <img src="https://img.shields.io/badge/Allure-FF6A00?style=for-the-badge" alt="Allure">
+  <img src="https://img.shields.io/badge/PyYAML-CB171E?style=for-the-badge" alt="PyYAML">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
-| Технология         | Назначение                                     |
-| ------------------ | ---------------------------------------------- |
-| Python             | Основной язык программирования                 |
-| Selenium WebDriver | Автоматизация действий в браузере              |
-| Pytest             | Запуск, организация и управление тестами       |
-| Pytest-BDD         | Реализация подхода Behavior-Driven Development |
-| Allure             | Формирование наглядных тестовых отчётов        |
-| PyYAML             | Чтение и обработка YAML-конфигурации           |
-| Git                | Контроль версий                                |
+| Технология | Назначение |
+|---|---|
+| Python | Основной язык программирования |
+| Selenium WebDriver | Автоматизация действий в браузере |
+| Pytest | Запуск, организация и управление тестами |
+| Pytest-BDD | Реализация подхода Behavior-Driven Development |
+| Allure | Формирование наглядных тестовых отчётов |
+| PyYAML | Чтение и обработка YAML-конфигурации |
+| Git | Контроль версий |
 
 ---
 
@@ -146,17 +139,17 @@ selenium-pytest-allure-framework/
 
 ### Назначение основных компонентов
 
-| Компонент                | Описание                                                     |
-| ------------------------ | ------------------------------------------------------------ |
-| `config.yaml`            | Конфигурация тестовых окружений и базовых URL                |
-| `conftest.py`            | Фикстуры Pytest, CLI-параметры и настройки тестового запуска |
-| `auth_data.py`           | Тестовые данные и настройки окружения                        |
-| `base_page.py`           | Базовые методы Selenium и явные ожидания                     |
-| `login_page_locators.py` | Локаторы элементов веб-интерфейса                            |
-| `features/`              | Файлы BDD-сценариев в формате Gherkin                        |
-| `testpaths/`             | Pytest-тесты и BDD-сценарии                                  |
-| `pytest.ini`             | Настройки Pytest, маркеры и конфигурация Allure              |
-| `requirements.txt`       | Зависимости проекта                                          |
+| Компонент | Описание |
+|---|---|
+| `config.yaml` | Конфигурация тестовых окружений и базовых URL |
+| `conftest.py` | Фикстуры Pytest, CLI-параметры и настройки тестового запуска |
+| `auth_data.py` | Тестовые данные и настройки окружения |
+| `base_page.py` | Базовые методы Selenium и явные ожидания |
+| `login_page_locators.py` | Локаторы элементов веб-интерфейса |
+| `features/` | Файлы BDD-сценариев в формате Gherkin |
+| `testpaths/` | Pytest-тесты и BDD-сценарии |
+| `pytest.ini` | Настройки Pytest, маркеры и конфигурация Allure |
+| `requirements.txt` | Зависимости проекта |
 
 ---
 
@@ -329,6 +322,6 @@ Allure позволяет анализировать результаты вып
 
 ---
 
-\<p align="center">
-&#x20; \<b>Разработано с использованием Python, Selenium, Pytest и Allure\</b>
-\</p>
+<p align="center">
+  <b>Разработано с использованием Python, Selenium, Pytest и Allure</b>
+</p>
