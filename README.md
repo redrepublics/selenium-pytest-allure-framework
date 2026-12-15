@@ -1,142 +1,106 @@
 # Selenium Pytest Allure Framework
 
-A Python-based UI test automation framework built with Selenium WebDriver, Pytest, and Allure.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.15-blue?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium&logoColor=white" alt="Selenium">
+  <img src="https://img.shields.io/badge/Pytest-Testing-0A9EDC?logo=pytest&logoColor=white" alt="Pytest">
+  <img src="https://img.shields.io/badge/Allure-Reporting-FF6A00?logo=allure&logoColor=white" alt="Allure">
+  <img src="https://img.shields.io/badge/BDD-Pytest--BDD-6C3483" alt="BDD">
+</p>
 
-The project demonstrates UI test automation practices, including parametrized testing, reusable page methods, test data management, and automated reporting.
+**Фреймворк автоматизированного UI-тестирования**, разработанный на Python с использованием Selenium WebDriver и Pytest. Проект демонстрирует построение переиспользуемой инфраструктуры автотестирования, работу с BDD, параметризацией, конфигурацией окружений и формированием Allure-отчётов.
 
-## Tech Stack
+## ⚡ Быстрый запуск
 
-- **Python** — programming language
-- **Selenium WebDriver** — browser automation
-- **Pytest** — test framework
-- **Allure** — test reporting
-- **Git** — version control
-
-## Project Structure
-
-```text
-selenium-pytest-allure-framework/
-│
-├── data/
-│   ├── __init__.py
-│   └── auth_data.py
-│
-├── pages/
-│   ├── __init__.py
-│   └── base_page.py
-│
-├── testpaths/
-│   ├── __init__.py
-│   └── test_login.py
-│
-├── locators/
-│   └── login_page_locators.py
-│
-├── conftest.py
-├── pytest.ini
-├── requirements.txt
-└── README.md
-```
-
-## Test Application
-
-The framework uses [SauceDemo](https://www.saucedemo.com/) as the demo application for UI automation testing.
-
-## Implemented Features
-
-- Browser initialization and teardown using Pytest fixtures
-- Reusable methods for browser interaction
-- Centralized test data management
-- Page element locators
-- Parametrized login tests
-- Multiple user authentication scenarios
-- Pytest markers for test categorization
-- Allure test reporting
-
-## Installation
-
-Clone the repository:
+### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/selenium-pytest-allure-framework.git
-```
-
-Navigate to the project directory:
-
-```bash
+git clone https://github.com/redrepublics/selenium-pytest-allure-framework.git
 cd selenium-pytest-allure-framework
 ```
 
-Create a virtual environment:
+### 2. Создание виртуального окружения
+
+**Windows:**
 
 ```bash
 python -m venv .venv
-```
-
-Activate the virtual environment:
-
-**Windows:**
-```bash
 .venv\Scripts\activate
 ```
 
-Install dependencies:
+**macOS / Linux:**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 3. Установка зависимостей
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Running Tests
-
-Run all tests:
+### 4. Запуск автотестов
 
 ```bash
+# Запуск всех тестов
 pytest
-```
 
-Run tests with a specific marker:
+# Выбор тестового окружения
+pytest --env dev
+pytest --env stage
+pytest --env prod
 
-```bash
-pytest -m smoke
-```
+# Запуск Smoke-тестов
+pytest --env dev -m smoke
 
-Run authorization tests:
-
-```bash
+# Запуск тестов авторизации
 pytest -m authorization
+
+# Запуск BDD-сценария корзины
+pytest testpaths/test_cart_bdd.py
 ```
 
-Run negative tests:
+### 5. Формирование Allure-отчёта
 
 ```bash
-pytest -m "authorization and negative"
-```
-
-## Allure Reports
-
-Generate test results:
-
-```bash
+# Запуск тестов с сохранением результатов
 pytest --alluredir=allure-results
-```
 
-Open the Allure report:
-
-```bash
+# Формирование и открытие интерактивного отчёта
 allure serve allure-results
 ```
 
-## Project Goals
-
-The main goal of this project is to develop practical skills in Python test automation and demonstrate knowledge of:
-
-- UI test automation
-- Selenium WebDriver
-- Pytest fixtures and parametrization
-- Page Object Model principles
-- Test organization and maintainability
-- Automated test reporting
+> Для работы команды `allure serve` необходимо отдельно установить Allure Commandline.
 
 ---
 
-**Project Status:** In Progress
+## 🛠️ Технологический стек
+
+<p align="center">
+  <a href="https://www.python.org/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="65" alt="Python">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.selenium.dev/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" width="65" alt="Selenium">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://docs.pytest.org/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="65" alt="Pytest">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://allurereport.org/">
+    <img src="https://avatars.githubusercontent.com/u/5879127?s=200&v=4" width="65" alt="Allure">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://git-scm.com/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="65" alt="Git">
+  </a>
+</p>
+
+| Технология | Назначение |
+|---|---|
+| Python | Основной язык программирования |
+| Selenium WebDriver | Автоматизация действий в
